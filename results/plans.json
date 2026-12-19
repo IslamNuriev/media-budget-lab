@@ -1,0 +1,135 @@
+{
+  "synthetic": true,
+  "seed": 42,
+  "candidates": 10626,
+  "horizon_weeks": 13,
+  "weekly_budget": 100.0,
+  "plans": {
+    "Current": {
+      "shares": {
+        "Search": 0.4,
+        "Video": 0.2,
+        "Social": 0.15,
+        "Display": 0.15,
+        "Audio": 0.1
+      },
+      "budget_moved": 0.0,
+      "estimated_gain": 0.0,
+      "posterior_sd": 0.0,
+      "gain_p10": 0.0,
+      "simulation_gain": 0.0,
+      "regret": 60.388389927331794
+    },
+    "Equal": {
+      "shares": {
+        "Search": 0.2,
+        "Video": 0.2,
+        "Social": 0.2,
+        "Display": 0.2,
+        "Audio": 0.2
+      },
+      "budget_moved": 0.2,
+      "estimated_gain": 68.74838029698537,
+      "posterior_sd": 40.22513977630436,
+      "gain_p10": 17.197789442412137,
+      "simulation_gain": -22.52013543490129,
+      "regret": 82.90852536223309
+    },
+    "Mean": {
+      "shares": {
+        "Search": 0.3,
+        "Video": 0.0,
+        "Social": 0.3,
+        "Display": 0.15,
+        "Audio": 0.25
+      },
+      "budget_moved": 0.30000000000000004,
+      "estimated_gain": 141.64118386413475,
+      "posterior_sd": 76.17865954502759,
+      "gain_p10": 44.01430346311551,
+      "simulation_gain": -147.65146575210082,
+      "regret": 208.0398556794326
+    },
+    "P10": {
+      "shares": {
+        "Search": 0.3,
+        "Video": 0.1,
+        "Social": 0.25,
+        "Display": 0.15,
+        "Audio": 0.2
+      },
+      "budget_moved": 0.2,
+      "estimated_gain": 122.31141569191098,
+      "posterior_sd": 42.89831979735651,
+      "gain_p10": 67.33500679637581,
+      "simulation_gain": -35.66324336047498,
+      "regret": 96.05163328780677
+    },
+    "P10 limited": {
+      "shares": {
+        "Search": 0.35,
+        "Video": 0.15,
+        "Social": 0.2,
+        "Display": 0.15,
+        "Audio": 0.15
+      },
+      "budget_moved": 0.10000000000000003,
+      "estimated_gain": 79.12236373450864,
+      "posterior_sd": 22.104298387342528,
+      "gain_p10": 50.79456553094484,
+      "simulation_gain": -1.732714648412987,
+      "regret": 62.12110457574478
+    },
+    "Oracle": {
+      "shares": {
+        "Search": 0.3,
+        "Video": 0.3,
+        "Social": 0.25,
+        "Display": 0.1,
+        "Audio": 0.05
+      },
+      "budget_moved": 0.2,
+      "estimated_gain": -43.696119509069575,
+      "posterior_sd": 36.50406799239323,
+      "gain_p10": -90.47796499346767,
+      "simulation_gain": 60.388389927331794,
+      "regret": 0.0
+    }
+  },
+  "benchmark": {
+    "first_seed": 43,
+    "histories": 100,
+    "results": {
+      "Current": {
+        "mean_regret": 56.65873869009138,
+        "p90_regret": 58.17280089053592,
+        "worse_than_current": 0
+      },
+      "Equal": {
+        "mean_regret": 79.61507346626446,
+        "p90_regret": 81.51870268694842,
+        "worse_than_current": 100
+      },
+      "Mean": {
+        "mean_regret": 20.650206751080894,
+        "p90_regret": 39.22604626216125,
+        "worse_than_current": 4
+      },
+      "P10": {
+        "mean_regret": 18.56056010895018,
+        "p90_regret": 35.13943774102056,
+        "worse_than_current": 1
+      },
+      "P10 limited": {
+        "mean_regret": 21.257377124236573,
+        "p90_regret": 35.437901480841234,
+        "worse_than_current": 0
+      },
+      "Oracle": {
+        "mean_regret": 0.0,
+        "p90_regret": 0.0,
+        "worse_than_current": 0
+      }
+    }
+  }
+}
